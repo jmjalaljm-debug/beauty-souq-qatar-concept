@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Souq Qatar — مفهوم تصميم مبدئي</title>
+<meta name="description" content="مفهوم تصميم تجريبي غير رسمي لمتجر Beauty Souq Qatar، بمنتجات وأسعار حقيقية من المتجر الرسمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17352b;--green:#0e6b4f;--mint:#e7f4ee;--cream:#fdf9f2;--gold:#c99a3c;--rose:#f6e3da;--muted:#5d6f68;--line:#e2e8e3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+img{max-width:100%;display:block}
+.demo{background:var(--ink);color:#fff;text-align:center;padding:8px 14px;font-size:13px;font-weight:700}
+header{position:sticky;top:0;background:rgba(253,249,242,.96);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:14px;padding:12px 16px}
+.logo{font-weight:900;font-size:22px;color:var(--green)} .logo span{color:var(--gold)}
+.nav nav{display:flex;gap:16px;margin-inline-start:auto;font-weight:700;font-size:14px}
+.nav a{color:var(--ink);text-decoration:none}
+.cartbtn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:800;cursor:pointer}
+.hero{max-width:1100px;margin:auto;padding:36px 16px;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+.badge{display:inline-block;background:var(--rose);color:#8a4b2a;border-radius:999px;padding:4px 14px;font-weight:800;font-size:13px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.25;font-weight:900;margin:12px 0}
+.hero h1 em{color:var(--green);font-style:normal}
+.hero p{color:var(--muted);font-size:17px}
+.cta{display:inline-block;background:var(--green);color:#fff;padding:13px 28px;border-radius:999px;font-weight:800;text-decoration:none;margin-top:18px}
+.cta.alt{background:#fff;color:var(--green);border:2px solid var(--green);margin-inline-start:8px}
+.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.trust span{background:var(--mint);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.heroimg{border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(23,53,43,.18);background:#fff}
+section{max-width:1100px;margin:auto;padding:30px 16px}
+h2{font-size:clamp(24px,4vw,34px);font-weight:900;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filters button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font-family:inherit;font-weight:800;cursor:pointer}
+.filters button.on{background:var(--green);color:#fff;border-color:var(--green)}
+.search{width:100%;padding:13px 18px;border:2px solid var(--line);border-radius:16px;font-family:inherit;font-size:16px;margin-bottom:16px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:1;background:#fff;display:grid;place-items:center;padding:14px;cursor:pointer}
+.card .ph img{max-height:100%;object-fit:contain}
+.card .bd{padding:14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.brand{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.4px}
+.card h3{font-size:15px;line-height:1.5;direction:ltr;text-align:right}
+.price{font-weight:900;color:var(--green);font-size:18px}
+.price s{color:#b3beb8;font-size:14px;font-weight:600}
+.off{background:#fdecec;color:#b3352b;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:800}
+.add{margin-top:auto;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:11px;font-family:inherit;font-weight:800;cursor:pointer}
+.add:hover{background:var(--green)}
+.quiz{background:linear-gradient(135deg,var(--green),#0a4d38);color:#fff;border-radius:28px;padding:30px 22px}
+.quiz h2{color:#fff}.quiz .sub{color:#cfe8dc}
+.prop{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:2px 12px;font-size:12px;font-weight:800;margin-bottom:10px}
+.qopts{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.qopts button{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;padding:9px 20px;font-family:inherit;font-weight:800;cursor:pointer}
+.qopts button.on{background:#fff;color:var(--green)}
+.qres{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.qres .card{color:var(--ink)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.why div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.why b{color:var(--green)}
+footer{background:var(--ink);color:#d8e6de;margin-top:30px}
+.foot{max-width:1100px;margin:auto;padding:30px 16px;font-size:14px}
+.foot a{color:#fff}
+.drawer{position:fixed;inset:0;background:rgba(10,30,22,.55);display:none;z-index:80}
+.drawer.open{display:block}
+.panel{position:absolute;top:0;inset-inline-end:0;height:100%;width:min(380px,92vw);background:#fff;padding:20px;overflow:auto}
+.panel h3{font-size:20px;margin-bottom:12px}
+.citem{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.modal{position:fixed;inset:0;background:rgba(10,30,22,.6);display:none;place-items:center;z-index:90;padding:16px}
+.modal.open{display:grid}
+.mbox{background:#fff;border-radius:24px;max-width:520px;width:100%;padding:22px;max-height:90vh;overflow:auto}
+.mbox img{max-height:280px;margin:auto;object-fit:contain}
+.close{float:left;background:var(--mint);border:0;border-radius:999px;width:36px;height:36px;font-size:18px;cursor:pointer}
+.toast{position:fixed;bottom:20px;inset-inline-start:50%;transform:translateX(50%);background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-weight:800;display:none;z-index:99}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:22px}.nav nav{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">مفهوم تصميم مبدئي تجريبي — ليس المتجر الرسمي · المنتجات والأسعار من المتجر الرسمي beautysoukqatar.com</div>
+<header><div class="nav">
+<div class="logo">Beauty <span>Souq</span> Qatar</div>
+<nav><a href="#products">المنتجات</a><a href="#quiz">روتين بشرتك</a><a href="#why">لماذا نحن</a><a href="#contact">تواصل</a></nav>
+<button class="cartbtn" onclick="openCart()">السلة (<span id="ccount">0</span>)</button>
+</div></header>
+
+<div class="hero">
+<div>
+<span class="badge">عناية كورية وطبية · قطر</span>
+<h1>بشرتك تستاهل <em>روتيناً واضحاً</em>، بالعربي</h1>
+<p>أكثر من 400 منتج من COSRX وAnua وBeauty of Joseon وCeraVe وThe Ordinary، مع توصيل خلال 24 ساعة داخل قطر ودفع عند الاستلام.</p>
+<a class="cta" href="#products">تسوّقي الآن</a>
+<a class="cta alt" href="#quiz">ابني روتينك</a>
+<div class="trust">
+<span>توصيل مجاني بالدوحة فوق 120 ر.ق</span><span>توصيل خلال 24 ساعة</span><span>دفع نقداً أو بالبطاقة عند الاستلام</span>
+</div>
+</div>
+<div class="heroimg"><img src="https://www.beautysoukqatar.com/cdn/shop/files/Arencia_PDRN_Booster_Shot.jpg?v=1798117340" alt="Arencia PDRN Booster Shot"></div>
+</div>
+
+<section id="products">
+<h2>منتجات مختارة بأسعارها الحقيقية</h2>
+<p class="sub">خصم 20% الحالي على المتجر مطبق على الأسعار أدناه كما تظهر في المتجر الرسمي، وعروض اشترِ 1 واحصل على 1 مجاناً موسومة كما هي.</p>
+<input class="search" id="search" type="search" placeholder="ابحثي عن منتج أو علامة… مثال: Anua أو واقي شمس" oninput="render()">
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section><div class="quiz" id="quiz">
+<span class="prop">ميزة مقترحة للتنفيذ داخل Shopify</span>
+<h2>روتين بشرتك في دقيقة</h2>
+<p class="sub">اختاري مشكلة بشرتك ونوعها، ونرشح لك منتجات حقيقية من المتجر. المتجر يعلن خطة بشرة شهرية، وهذا الاختبار تصور تفاعلي مقترح لها.</p>
+<b>ما مشكلة بشرتك الأساسية؟</b>
+<div class="qopts" id="q1"></div>
+<b>نوع بشرتك؟</b>
+<div class="qopts" id="q2"></div>
+<button class="cta" style="background:#fff;color:var(--green)" onclick="quizResult()">اعرضي روتيني</button>
+<div class="qres" id="qres"></div>
+</div></section>
+
+<section id="why">
+<h2>لماذا Beauty Souq؟</h2>
+<p class="sub">حقائق من المتجر الرسمي، مرتبة بوضوح للعميلة العربية.</p>
+<div class="why">
+<div><b>تشكيلة واسعة</b><br>438 منتجاً: سيرومات، مرطبات، واقيات شمس، ماسكات وعناية بالشعر والجسم.</div>
+<div><b>علامات موثوقة</b><br>COSRX، Anua، SKIN1004، CeraVe، The Ordinary، La Roche-Posay وغيرها.</div>
+<div><b>توصيل سريع</b><br>خلال 24 ساعة داخل قطر، ومجاني بالدوحة للطلبات فوق 120 ر.ق.</div>
+<div><b>دفع مرن</b><br>نقداً أو بالبطاقة عند الاستلام، ودعم عبر واتساب.</div>
+</div>
+</section>
+
+<footer id="contact"><div class="foot">
+<b style="color:#fff;font-size:18px">Beauty Souq Qatar</b><br>
+المكتب B9، مبنى 488، شارع 340، منطقة 55، العزيزية، الدوحة · الاثنين إلى السبت 10 صباحاً – 11 مساءً<br>
+واتساب: <a href="https://wa.me/97471538325">+974 7153 8325</a> · البريد: <a href="mailto:sales@beautysouq.com.qa">sales@beautysouq.com.qa</a><br>
+المتجر الرسمي: <a href="https://www.beautysoukqatar.com/">beautysoukqatar.com</a><br><br>
+<small>هذا مفهوم تصميم مبدئي للعرض فقط وليس المتجر الرسمي، ولا تتم فيه عمليات شراء حقيقية. الصور والمنتجات والأسعار مأخوذة من المتجر الرسمي لغرض توضيح التصميم، والأسعار والعروض قد تتغير. التنفيذ النهائي يكون داخل Shopify ببيانات المتجر الرسمية الكاملة.</small>
+</div></footer>
+
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeCart()">
+<div class="panel"><button class="close" onclick="closeCart()">✕</button>
+<h3>سلة التسوق (تجريبية)</h3><div id="citems"></div>
+<p style="margin-top:14px;font-weight:900">المجموع: <span id="ctotal">0</span> ر.ق</p>
+<p id="shipnote" style="color:var(--muted);font-size:14px"></p>
+<button class="add" style="width:100%;margin-top:12px" onclick="toast('هذه سلة تجريبية للعرض فقط')">إتمام الطلب (تجريبي)</button>
+</div></div>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+<div class="mbox"><button class="close" onclick="closeModal()">✕</button><div id="mbody"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const IMG='https://www.beautysoukqatar.com/cdn/shop/files/';
+const P=[
+{n:'Arencia PDRN Booster Shot 30ml - Buy 1 Get 1 Free',b:'Arencia',p:129,c:null,cat:'serum',img:'Arencia_PDRN_Booster_Shot.jpg?v=1798117340',h:'arencia-pdrn-booster-shot-30ml-buy-1-get-1',tag:'اشترِ 1 واحصل على 1 مجاناً',goal:['glow','aging']},
+{n:'Beauty of Joseon Glow Serum Propolis + Niacinamide',b:'Beauty of Joseon',p:56,c:70,cat:'serum',img:'beauty-joseon-01.jpg?v=1796053230',h:'beauty-of-joseon-glow-serum-propolis-niacinamide',goal:['glow','acne']},
+{n:'Beauty of Joseon Dynasty Cream 50ml',b:'Beauty of Joseon',p:72,c:90,cat:'cream',img:'beauty-of-joseon-dynasty-cream-50ml.webp?v=1796053216',h:'beauty-of-joseon-dynasty-cream-50ml',goal:['dry','glow']},
+{n:'Anua Heartleaf 77% Soothing Toner 250ml',b:'Anua',p:65.6,c:82,cat:'toner',img:'WhatsApp-Image-2023-12-14-at-00.06.47.jpg?v=1796053215',h:'anua-heartleaf-77-soothing-toner-250ml',goal:['acne','sensitive']},
+{n:'ANUA Peach 70% Niacinamide Serum 30ml',b:'Anua',p:68,c:85,cat:'serum',img:'WhatsApp-Image-2024-02-29-at-14.00.45.jpg?v=1796053206',h:'anua-peach-70-niacinamide-serum-30ml',goal:['glow','spots']},
+{n:'Beauty of Joseon Relief Sun Rice + Probiotics 50ml',b:'Beauty of Joseon',p:60,c:75,cat:'sun',img:'Beauty-of-Joseon-Daily-Relief-Sunscreen-for-face-Sun-moisturizing-with-Broad-Spectrum-SPF-40-Korean-sunscreen-skincare-50ml-1.69-fl.oz.jpg?v=1796053107',h:'beauty-of-joseon-relief-sun-rice-probiotics-50ml',goal:['sun','sensitive']},
+{n:'La Roche-Posay Cicaplast Baume B5',b:'La Roche-Posay',p:120,c:150,cat:'cream',img:'Facial-Skin-Care.jpg?v=1796053305',h:'la-roche-posay-cicaplast-baume-b5',goal:['sensitive','dry']},
+{n:'Skin 1004 Madagascar Centella Ampoule 30ml',b:'SKIN1004',p:23.2,c:29,cat:'serum',img:'Skin1004-Madagascar-Centella-Ampoule-30ml.jpg?v=1796053150',h:'skin-1004-madagascar-centella-ampoule-30ml',goal:['sensitive','acne']},
+{n:'CeraVe Moisturizing Cream 236ml',b:'CeraVe',p:68,c:85,cat:'cream',img:'cerave-1.jpg?v=1796053272',h:'cerave-moisturizing-cream-236ml',goal:['dry','sensitive']},
+{n:'The Ordinary Niacinamide 10% + Zinc 1% 30ml',b:'The Ordinary',p:44,c:55,cat:'serum',img:'96.png?v=1796053327',h:'the-ordinary-niacinamide-10-zinc-1-30ml',goal:['acne','spots']}
+];
+const CATS={all:'الكل',serum:'سيرومات',cream:'مرطبات',toner:'تونر',sun:'واقي شمس'};
+let cat='all',cart=[];
+const fmt=x=>x%1?x.toFixed(2):x;
+function card(p,i){return `<div class="card"><div class="ph" onclick="quick(${i})"><img loading="lazy" src="${IMG}${p.img}" alt="${p.n}"></div>
+<div class="bd"><span class="brand">${p.b}</span><h3>${p.n}</h3>
+${p.tag?`<span class="off">${p.tag}</span>`:''}
+<div class="price">${fmt(p.p)} ر.ق ${p.c?`<s>${fmt(p.c)}</s> <span class="off">-20%</span>`:''}</div>
+<button class="add" onclick="add(${i})">أضيفي إلى السلة</button></div></div>`}
+function render(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ const list=P.map((p,i)=>[p,i]).filter(([p])=>(cat==='all'||p.cat===cat)&&(!q||(p.n+' '+p.b).toLowerCase().includes(q)));
+ document.getElementById('grid').innerHTML=list.length?list.map(([p,i])=>card(p,i)).join(''):'<p>لا توجد نتائج مطابقة في هذا المفهوم.</p>';
+ document.getElementById('filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="${k===cat?'on':''}" onclick="cat='${k}';render()">${v}</button>`).join('');
+}
+function add(i){cart.push(P[i]);document.getElementById('ccount').textContent=cart.length;toast('أُضيف إلى السلة التجريبية');drawCart()}
+function drawCart(){
+ const t=cart.reduce((s,p)=>s+p.p,0);
+ document.getElementById('citems').innerHTML=cart.length?cart.map(p=>`<div class="citem"><span dir="ltr">${p.n}</span><b>${fmt(p.p)} ر.ق</b></div>`).join(''):'<p>السلة فارغة.</p>';
+ document.getElementById('ctotal').textContent=fmt(Math.round(t*100)/100);
+ document.getElementById('shipnote').textContent=t>=120?'طلبك فوق 120 ر.ق: توصيل مجاني داخل الدوحة حسب المتجر الرسمي.':(t>0?`أضيفي ${fmt(Math.round((120-t)*100)/100)} ر.ق للوصول إلى التوصيل المجاني بالدوحة.`:'');
+}
+function openCart(){drawCart();document.getElementById('drawer').classList.add('open')}
+function closeCart(){document.getElementById('drawer').classList.remove('open')}
+function quick(i){const p=P[i];document.getElementById('mbody').innerHTML=`<img src="${IMG}${p.img}" alt="${p.n}">
+<span class="brand">${p.b}</span><h3 dir="ltr" style="text-align:right">${p.n}</h3>
+<div class="price">${fmt(p.p)} ر.ق ${p.c?`<s>${fmt(p.c)}</s>`:''}</div>
+<p style="color:var(--muted)">عرض سريع تجريبي. الوصف الكامل وطريقة الاستخدام والمكونات في صفحة المنتج الرسمية، وسيتم تحسينها بالعربية والإنجليزية عند التنفيذ.</p>
+<button class="add" style="width:100%" onclick="add(${i});closeModal()">أضيفي إلى السلة</button>
+<p style="margin-top:10px"><a href="https://www.beautysoukqatar.com/products/${p.h}" target="_blank" rel="noopener">فتح المنتج في المتجر الرسمي</a></p>`;
+document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+const GOALS={acne:'حب الشباب والمسام',glow:'النضارة والإشراق',spots:'التصبغات',dry:'الجفاف',sensitive:'الحساسية والاحمرار',sun:'الحماية من الشمس',aging:'علامات التقدم بالعمر'};
+const TYPES={oily:'دهنية',dry:'جافة',combo:'مختلطة',sensitive:'حساسة'};
+let goal='glow',type='combo';
+function quizOpts(){
+ document.getElementById('q1').innerHTML=Object.entries(GOALS).map(([k,v])=>`<button class="${k===goal?'on':''}" onclick="goal='${k}';quizOpts()">${v}</button>`).join('');
+ document.getElementById('q2').innerHTML=Object.entries(TYPES).map(([k,v])=>`<button class="${k===type?'on':''}" onclick="type='${k}';quizOpts()">${v}</button>`).join('');
+}
+function quizResult(){
+ let rec=P.map((p,i)=>[p,i]).filter(([p])=>p.goal.includes(goal));
+ if(type==='dry')rec.sort((a,b)=>(b[0].cat==='cream')-(a[0].cat==='cream'));
+ rec=rec.slice(0,3);
+ document.getElementById('qres').innerHTML=rec.length?rec.map(([p,i])=>card(p,i)).join(''):'<p>لا توجد توصية مطابقة في منتجات هذا المفهوم.</p>';
+}
+render();quizOpts();
+</script>
+</body>
+</html>
